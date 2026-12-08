@@ -42,3 +42,8 @@
   from = "/api/mercado"
   to = "/.netlify/functions/mercado"
   status = 200
+
+[[redirects]]
+  from = "/api/sercop"
+  to = "/.netlify/functions/sercop"
+  status = 200
